@@ -1,5 +1,5 @@
 # first-demo
-My name is Divyanshu
+My name is Divyanshu Kumar
 <br>
 This is my first git hub repository.
 <br>
